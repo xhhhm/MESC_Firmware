@@ -130,8 +130,11 @@ Time
 Trigonometric
 */
 
-#define CONST_PI_F   (3.14159274f)
-#define CONST_2_PI_F (6.28318531f)
+// #define CONST_PI_F   (3.14159274f)
+// #define CONST_2_PI_F (6.28318531f)
+
+#define CONST_PI_F   (3.14159265f)   // 常见标准形式
+#define CONST_2_PI_F (6.28318530f)
 
 /*
 CONVERSIONS

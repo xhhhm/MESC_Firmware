@@ -734,9 +734,9 @@ typedef struct {
 ////////////////////////Main typedef for starting a motor instance////////////////////////
 ///////////////////////////////////////////////////////////////////////////////////////////
 typedef struct{
-	TIM_HandleTypeDef *mtimer; //3 phase PWM timer
-	TIM_HandleTypeDef *stimer; //Timer that services the slowloop
-	TIM_HandleTypeDef *enctimer; //Timer devoted to taking incremental encoder inputs
+	TIM_HandleTypeDef *mtimer; //3 phase PWM timer,三相脉宽调制定时器
+	TIM_HandleTypeDef *stimer; //Timer that services the slowloop,为慢循环服务的定时器
+	TIM_HandleTypeDef *enctimer; //Timer devoted to taking incremental encoder inputs,用于接收增量编码器输入的定时器
 //problematic if there is no SPI allocated//	SPI_HandleTypeDef *encspi; //The SPI we have configured to talk to the encoder for this motor instance
 	motor_state_e MotorState;
 	motor_sensor_mode_e MotorSensorMode;
